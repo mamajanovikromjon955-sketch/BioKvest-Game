@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>BioKvest: Sirli Laboratoriya</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2e7d32">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="game-container">
+    <!-- Bosh menyu (Xonalar xaritasi) -->
+    <div id="start-menu-overlay">
+        <div id="start-menu-card">
+            <div class="menu-top-row">
+                <div class="menu-lang-group">
+                    <button class="menu-lang-btn active" data-lang="uz">OʻZ</button>
+                    <button class="menu-lang-btn" data-lang="ru">RU</button>
+                    <button class="menu-lang-btn" data-lang="en">EN</button>
+                </div>
+                <button id="btn-menu-rules" class="menu-rules-btn">📖 O'yin qoidalari</button>
+            </div>
+            <h1 id="menu-main-title">BioKvest: Sirli Laboratoriya</h1>
+            <p id="menu-subtitle">Biologiya laboratoriyalaridan bilimingiz yordamida chiqib keting!</p>
+            <div id="rooms-grid"></div>
+        </div>
+    </div>
+
+    <!-- Chap tarafdagi inventar paneli -->
+    <aside id="inventory-panel">
+        <button class="inv-arrow" id="inv-up">▲</button>
+        <div id="inventory-slots">
+            <div class="inv-slot" data-slot="0"></div>
+            <div class="inv-slot" data-slot="1"></div>
+            <div class="inv-slot" data-slot="2"></div>
+            <div class="inv-slot" data-slot="3"></div>
+            <div class="inv-slot" data-slot="4"></div>
+        </div>
+        <button class="inv-arrow" id="inv-down">▼</button>
+    </aside>
+
+    <!-- Asosiy o'yin maydoni (Xona) -->
+    <main id="room-viewport">
+        <div id="room-scene"></div>
+        <div id="toast-message" class="hidden"></div>
+        <div id="puzzle-modal" class="hidden">
+            <div id="puzzle-box">
+                <button id="close-puzzle">✕</button>
+                <h3 id="puzzle-title">Jumboq</h3>
+                <div id="puzzle-content"></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pastki boshqaruv paneli -->
+    <footer id="bottom-bar">
+        <button class="bar-btn" id="btn-home-menu" title="Menyu">🏠</button>
+        <div class="status-badge" id="timer-box">⏱ <span id="timer">00:00</span></div>
+        <button class="bar-btn" id="btn-room-title">1-Xona: Mikrobiologiya</button>
+        
+        <div id="lang-switcher">
+            <button class="lang-btn active" data-lang="uz">OʻZ</button>
+            <button class="lang-btn" data-lang="ru">RU</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <div class="status-badge" id="score-box">🧬 <span id="score">100</span></div>
+        <button class="bar-btn hint-btn" id="btn-hint">💡 Yordam</button>
+    </footer>
+</div>
+
+<script src="lang.js"></script>
+<script src="effects.js"></script>
+<script src="level1.js"></script>
+<script src="level2.js"></script>
+<script src="level3.js"></script>
+<script src="level4.js"></script>
+<script src="level5.js"></script>
+<script src="menu.js"></script>
+<script src="engine.js"></script>
+</body>
+</html>
