@@ -1,0 +1,13 @@
+{
+  "name": "biokvest-game",
+  "version": "1.0.0",
+  "description": "BioKvest: Sirli Laboratoriya - Biologiya Escape Room o'yini",
+  "scripts": {
+    "build": "echo 'Web ready'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  }
+}
