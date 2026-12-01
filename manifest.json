@@ -1,0 +1,17 @@
+{
+  "name": "BioKvest: Sirli Laboratoriya",
+  "short_name": "BioKvest",
+  "description": "Biologiyaga oid interaktiv Escape Room kvest o'yini (O'zbek, Rus, Ingliz tillarida)",
+  "start_url": "./index.html",
+  "display": "landscape",
+  "orientation": "landscape",
+  "background_color": "#e8f5e9",
+  "theme_color": "#2e7d32",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2941/2941552.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
