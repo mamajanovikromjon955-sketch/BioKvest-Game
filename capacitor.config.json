@@ -1,0 +1,6 @@
+{
+  "appId": "uz.biokvest.game",
+  "appName": "BioKvest",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
